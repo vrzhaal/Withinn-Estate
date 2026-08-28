@@ -1,0 +1,343 @@
+{
+  "nav": {
+    "home": "Home",
+    "properties": "Properties",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "favorites": "Favorites",
+    "contactUs": "Contact Us",
+    "admin": "Admin"
+  },
+  "hero": {
+    "eyebrow": "Property Agency & Management",
+    "title": "PROPERTY AGENCY & MANAGEMENT",
+    "subtitle": "Exceptional Properties. Thoughtful Management. Better Living.",
+    "explore": "Explore Properties",
+    "contact": "Contact Us",
+    "scroll": "Scroll",
+    "modelCaption": "The Pavilion — interactive scale model. Move your cursor to explore.",
+    "coordinates": "Seminyak · 8°41′S 115°10′E"
+  },
+  "services": {
+    "eyebrow": "What We Do",
+    "title": "Full-Service Real Estate, Handled Properly",
+    "items": {
+      "sales": {
+        "title": "Property Sales",
+        "description": "Curated representation for buyers and sellers of villas, residences and estates, from valuation to closing."
+      },
+      "management": {
+        "title": "Property Management",
+        "description": "Day-to-day operations, maintenance, staffing and guest turnover handled by a dedicated management team."
+      },
+      "consultation": {
+        "title": "Property Consultation",
+        "description": "Independent advice on positioning, renovation and market timing before you list or acquire."
+      },
+      "investment": {
+        "title": "Investment Consulting",
+        "description": "Yield modelling, ownership structuring and portfolio strategy for private and institutional investors."
+      }
+    }
+  },
+  "featured": {
+    "eyebrow": "Curated Selection",
+    "title": "Featured Properties",
+    "viewAll": "View All Properties"
+  },
+  "about": {
+    "eyebrow": "Who We Are",
+    "title": "We Manage More Than Properties.",
+    "body": "We connect people with exceptional properties while providing professional property management and real-estate services.",
+    "stats": {
+      "experience": "Years Experience",
+      "properties": "Properties",
+      "clients": "Happy Clients",
+      "support": "Property Support"
+    }
+  },
+  "map": {
+    "eyebrow": "Where We Operate",
+    "title": "Property Locations",
+    "subtitle": "An interactive look at where our current portfolio sits.",
+    "viewProperty": "View Property",
+    "note": "Connect a Mapbox or Google Maps key in Settings to enable a live tiled map. Showing an illustrative map for now."
+  },
+  "contact": {
+    "eyebrow": "Get In Touch",
+    "title": "Start The Conversation",
+    "subtitle": "Tell us what you're looking for and an agent will respond within one business day.",
+    "form": {
+      "name": "Full name",
+      "email": "Email address",
+      "phone": "Phone number",
+      "property": "Property of interest",
+      "propertyNone": "General inquiry",
+      "message": "Message",
+      "submit": "Send Inquiry",
+      "sending": "Sending…",
+      "success": "Thank you — your inquiry has been received. An agent will reach out shortly.",
+      "error": "Something went wrong sending your inquiry. Please try WhatsApp instead.",
+      "whatsappCta": "Chat on WhatsApp"
+    }
+  },
+  "footer": {
+    "tagline": "Exceptional properties, thoughtfully managed.",
+    "navigation": "Navigation",
+    "social": "Follow",
+    "newsletter": {
+      "title": "Stay informed about exceptional properties.",
+      "placeholder": "Your email address",
+      "submit": "Subscribe",
+      "success": "You're subscribed."
+    },
+    "rights": "All rights reserved."
+  },
+  "properties": {
+    "eyebrow": "The Portfolio",
+    "title": "Properties",
+    "searchPlaceholder": "Search by name, area or city…",
+    "filters": {
+      "location": "Location",
+      "allLocations": "All locations",
+      "type": "Property Type",
+      "allTypes": "All types",
+      "price": "Price Range",
+      "bedrooms": "Bedrooms",
+      "any": "Any",
+      "bathrooms": "Bathrooms",
+      "status": "Status",
+      "allStatus": "All status",
+      "sort": "Sort by",
+      "reset": "Reset filters"
+    },
+    "sortOptions": {
+      "newest": "Newest",
+      "price-asc": "Price: Low to High",
+      "price-desc": "Price: High to Low",
+      "featured": "Featured"
+    },
+    "resultsCount": "{count} properties found",
+    "noResults": "No properties match your filters.",
+    "noResultsHint": "Try widening your search or resetting the filters."
+  },
+  "propertyTypes": {
+    "villa": "Villa",
+    "house": "House",
+    "apartment": "Apartment",
+    "estate": "Estate",
+    "land": "Land",
+    "commercial": "Commercial"
+  },
+  "statusLabels": {
+    "draft": "Draft",
+    "published": "For Sale",
+    "featured": "Featured",
+    "sold": "Sold",
+    "rented": "Rented",
+    "archived": "Archived"
+  },
+  "propertyDetail": {
+    "overview": "Overview",
+    "description": "Description",
+    "features": "Features & Amenities",
+    "gallery": "Gallery",
+    "location": "Location",
+    "schedule": "Schedule a Viewing",
+    "contactAgent": "Contact Agent",
+    "whatsappAgent": "WhatsApp Agent",
+    "listedBy": "Listed by",
+    "similar": "You May Also Like",
+    "bedrooms": "Bedrooms",
+    "bathrooms": "Bathrooms",
+    "landSize": "Land Size",
+    "buildingSize": "Building Size",
+    "parking": "Parking",
+    "propertyType": "Property Type",
+    "yearBuilt": "Year Built",
+    "certificate": "Certificate",
+    "scheduleModal": {
+      "title": "Schedule a Viewing",
+      "date": "Preferred date",
+      "submit": "Request Viewing",
+      "success": "Request received — we'll confirm your viewing shortly."
+    }
+  },
+  "features": {
+    "pool": "Swimming Pool",
+    "garden": "Garden",
+    "garage": "Garage",
+    "furnished": "Furnished",
+    "ocean_view": "Ocean View",
+    "smart_home": "Smart Home",
+    "security": "Security",
+    "air_conditioning": "Air Conditioning",
+    "parking": "Parking"
+  },
+  "common": {
+    "loading": "Loading…",
+    "error": "Something went wrong.",
+    "backHome": "Back to Home",
+    "viewDetails": "View Details",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "close": "Close",
+    "language": "Language",
+    "currency": "IDR"
+  },
+  "errorStates": {
+    "notFoundTitle": "Page Not Found",
+    "notFoundBody": "The page you're looking for doesn't exist or has moved.",
+    "unauthorizedTitle": "Restricted Area",
+    "unauthorizedBody": "You need administrator access to view this page.",
+    "noPropertiesTitle": "No Properties Yet",
+    "noPropertiesBody": "Once properties are published they will appear here.",
+    "uploadErrorTitle": "Upload Failed",
+    "uploadErrorBody": "That image couldn't be uploaded. Check the file size and format, then try again."
+  },
+  "admin": {
+    "login": {
+      "title": "Admin Sign In",
+      "subtitle": "Property Agency & Management console",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Sign In",
+      "signingIn": "Signing in…",
+      "demoNote": "Demo credentials are provisioned via Netlify Identity — see project README.",
+      "back": "Back to website"
+    },
+    "sidebar": {
+      "dashboard": "Dashboard",
+      "properties": "Properties",
+      "addProperty": "Add Property",
+      "inquiries": "Inquiries",
+      "agents": "Agents",
+      "settings": "Settings",
+      "logout": "Logout",
+      "viewSite": "View Site"
+    },
+    "topbar": {
+      "search": "Search…",
+      "notifications": "Notifications"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "welcome": "Here's how the portfolio is performing.",
+      "totalProperties": "Total Properties",
+      "published": "Published",
+      "drafts": "Drafts",
+      "sold": "Sold / Rented",
+      "totalInquiries": "Total Inquiries",
+      "listingsOverTime": "Listings Over Time",
+      "inquiriesOverTime": "Inquiries Over Time",
+      "statusBreakdown": "Property Status",
+      "recentProperties": "Recent Properties",
+      "recentInquiries": "Recent Inquiries",
+      "activity": "Activity Timeline"
+    },
+    "propertiesTable": {
+      "title": "Properties",
+      "add": "Add Property",
+      "image": "Image",
+      "name": "Property Name",
+      "location": "Location",
+      "price": "Price",
+      "type": "Type",
+      "status": "Status",
+      "created": "Created",
+      "actions": "Actions",
+      "view": "View",
+      "edit": "Edit",
+      "duplicate": "Duplicate",
+      "delete": "Delete",
+      "publish": "Publish",
+      "unpublish": "Unpublish",
+      "deleteConfirm": "Delete this property permanently? This cannot be undone.",
+      "empty": "No properties yet — add your first listing."
+    },
+    "propertyForm": {
+      "newTitle": "Add Property",
+      "editTitle": "Edit Property",
+      "sectionBasics": "Basics",
+      "sectionDetails": "Details",
+      "sectionFeatures": "Features",
+      "sectionImages": "Images",
+      "sectionLocation": "Location & Contact",
+      "sectionSeo": "SEO",
+      "title": "Property Title",
+      "slug": "Slug",
+      "description": "Description",
+      "price": "Price",
+      "currency": "Currency",
+      "location": "Location",
+      "address": "Address",
+      "propertyType": "Property Type",
+      "status": "Status",
+      "bedrooms": "Bedrooms",
+      "bathrooms": "Bathrooms",
+      "landSize": "Land Size (m²)",
+      "buildingSize": "Building Size (m²)",
+      "parking": "Parking",
+      "yearBuilt": "Year Built",
+      "certificate": "Certificate",
+      "featured": "Mark as Featured",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "whatsapp": "WhatsApp Override",
+      "agent": "Agent",
+      "seoTitle": "SEO Title",
+      "seoDescription": "SEO Description",
+      "uploadHint": "Drag & drop images here, or click to browse",
+      "setFeaturedImage": "Set as cover",
+      "save": "Save Property",
+      "saveDraft": "Save as Draft",
+      "publish": "Save & Publish",
+      "saving": "Saving…",
+      "saved": "Property saved.",
+      "validationError": "Please fix the highlighted fields."
+    },
+    "inquiries": {
+      "title": "Inquiries",
+      "name": "Name",
+      "contact": "Contact",
+      "property": "Property",
+      "message": "Message",
+      "date": "Date",
+      "status": "Status",
+      "empty": "No inquiries yet.",
+      "statusOptions": {
+        "new": "New",
+        "contacted": "Contacted",
+        "follow-up": "Follow-up",
+        "closed": "Closed"
+      }
+    },
+    "agents": {
+      "title": "Agents",
+      "add": "Add Agent",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "whatsapp": "WhatsApp",
+      "bio": "Bio"
+    },
+    "settings": {
+      "title": "Settings",
+      "company": "Company Profile",
+      "companyName": "Company Name",
+      "logo": "Logo URL",
+      "phone": "Phone",
+      "whatsapp": "WhatsApp Number",
+      "email": "Email",
+      "address": "Address",
+      "social": "Social Links",
+      "seo": "SEO Defaults",
+      "currency": "Default Currency",
+      "save": "Save Settings",
+      "saved": "Settings updated."
+    }
+  }
+}

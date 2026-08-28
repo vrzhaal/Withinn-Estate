@@ -1,0 +1,165 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  * {
+    @apply border-charcoal-100;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-ivory-100 font-sans text-charcoal-900 antialiased;
+    overflow-x: hidden;
+  }
+
+  /* Lenis drives scrolling itself; native smooth-scroll would fight it. */
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display font-light;
+    text-wrap: balance;
+  }
+
+  ::selection {
+    @apply bg-bronze-400/30 text-charcoal-900;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-ivory-200;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-charcoal-400/50;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-charcoal-600;
+  }
+
+  input,
+  select,
+  textarea {
+    @apply font-sans;
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-[1440px] px-6 md:px-10 lg:px-16;
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-medium uppercase tracking-widest2 text-bronze-500;
+  }
+
+  .heading-xl {
+    @apply font-display text-[clamp(2.6rem,6vw,5.2rem)] font-light leading-[1.02] tracking-tight;
+  }
+
+  .heading-lg {
+    @apply font-display text-[clamp(2rem,4vw,3.4rem)] font-light leading-[1.08] tracking-tight;
+  }
+
+  .heading-md {
+    @apply font-display text-[clamp(1.5rem,2.4vw,2.2rem)] font-light leading-tight;
+  }
+
+  .body-lg {
+    @apply text-base leading-relaxed text-charcoal-600 md:text-lg;
+  }
+
+  .glass {
+    @apply border border-white/15 bg-charcoal-900/55 backdrop-blur-xl;
+  }
+
+  .glass-light {
+    @apply border border-charcoal-900/10 bg-ivory-50/80 backdrop-blur-xl;
+  }
+
+  .hairline {
+    @apply h-px w-full bg-charcoal-900/10;
+  }
+
+  .field {
+    @apply w-full rounded-none border-0 border-b border-charcoal-900/20 bg-transparent px-0 py-3 text-sm
+      text-charcoal-900 outline-none transition-colors duration-300 ease-premium
+      placeholder:text-charcoal-400 focus:border-bronze-400;
+  }
+
+  .field-boxed {
+    @apply w-full rounded-lg border border-charcoal-900/12 bg-white px-3.5 py-2.5 text-sm text-charcoal-900
+      outline-none transition-all duration-300 ease-premium placeholder:text-charcoal-400
+      focus:border-bronze-400 focus:ring-4 focus:ring-bronze-400/10;
+  }
+
+  .label {
+    @apply mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.16em] text-charcoal-400;
+  }
+
+  .card-surface {
+    @apply rounded-2xl border border-charcoal-900/8 bg-white shadow-[0_1px_2px_rgba(23,19,16,0.04)];
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .grabbing {
+    cursor: grabbing;
+  }
+
+  .cursor-none-desktop {
+    @media (min-width: 1024px) and (pointer: fine) {
+      cursor: none;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

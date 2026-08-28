@@ -1,0 +1,343 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "properties": "Properti",
+    "services": "Layanan",
+    "about": "Tentang",
+    "contact": "Kontak",
+    "favorites": "Favorit",
+    "contactUs": "Hubungi Kami",
+    "admin": "Admin"
+  },
+  "hero": {
+    "eyebrow": "Property Agency & Management",
+    "title": "PROPERTY AGENCY & MANAGEMENT",
+    "subtitle": "Properti Terbaik. Pengelolaan Profesional. Hidup Lebih Baik.",
+    "explore": "Lihat Properti",
+    "contact": "Hubungi Kami",
+    "scroll": "Gulir",
+    "modelCaption": "The Pavilion — model skala interaktif. Gerakkan kursor untuk menjelajah.",
+    "coordinates": "Seminyak · 8°41′S 115°10′E"
+  },
+  "services": {
+    "eyebrow": "Layanan Kami",
+    "title": "Layanan Properti Menyeluruh, Dikerjakan dengan Benar",
+    "items": {
+      "sales": {
+        "title": "Penjualan Properti",
+        "description": "Representasi terkurasi bagi pembeli dan penjual vila, residensial dan estate, dari valuasi hingga transaksi selesai."
+      },
+      "management": {
+        "title": "Pengelolaan Properti",
+        "description": "Operasional harian, perawatan, staf dan pergantian tamu ditangani oleh tim manajemen khusus."
+      },
+      "consultation": {
+        "title": "Konsultasi Properti",
+        "description": "Saran independen mengenai positioning, renovasi dan waktu pasar sebelum Anda menjual atau membeli."
+      },
+      "investment": {
+        "title": "Konsultasi Investasi",
+        "description": "Pemodelan imbal hasil, struktur kepemilikan dan strategi portofolio untuk investor pribadi maupun institusi."
+      }
+    }
+  },
+  "featured": {
+    "eyebrow": "Pilihan Terkurasi",
+    "title": "Properti Unggulan",
+    "viewAll": "Lihat Semua Properti"
+  },
+  "about": {
+    "eyebrow": "Siapa Kami",
+    "title": "Kami Mengelola Lebih dari Sekadar Properti.",
+    "body": "Kami menghubungkan orang dengan properti terbaik sekaligus menyediakan layanan pengelolaan properti dan real-estate yang profesional.",
+    "stats": {
+      "experience": "Tahun Pengalaman",
+      "properties": "Properti",
+      "clients": "Klien Puas",
+      "support": "Dukungan Properti"
+    }
+  },
+  "map": {
+    "eyebrow": "Wilayah Operasi",
+    "title": "Lokasi Properti",
+    "subtitle": "Tampilan interaktif lokasi portofolio kami saat ini.",
+    "viewProperty": "Lihat Properti",
+    "note": "Hubungkan kunci Mapbox atau Google Maps di Pengaturan untuk peta bertingkat langsung. Saat ini menampilkan peta ilustratif."
+  },
+  "contact": {
+    "eyebrow": "Hubungi Kami",
+    "title": "Mulai Percakapan",
+    "subtitle": "Beri tahu kami apa yang Anda cari dan agen kami akan merespons dalam satu hari kerja.",
+    "form": {
+      "name": "Nama lengkap",
+      "email": "Alamat email",
+      "phone": "Nomor telepon",
+      "property": "Properti yang diminati",
+      "propertyNone": "Pertanyaan umum",
+      "message": "Pesan",
+      "submit": "Kirim Pertanyaan",
+      "sending": "Mengirim…",
+      "success": "Terima kasih — pertanyaan Anda telah kami terima. Agen kami akan segera menghubungi Anda.",
+      "error": "Terjadi kesalahan saat mengirim pertanyaan. Silakan coba melalui WhatsApp.",
+      "whatsappCta": "Chat via WhatsApp"
+    }
+  },
+  "footer": {
+    "tagline": "Properti terbaik, dikelola dengan penuh perhatian.",
+    "navigation": "Navigasi",
+    "social": "Ikuti Kami",
+    "newsletter": {
+      "title": "Dapatkan informasi properti terbaik.",
+      "placeholder": "Alamat email Anda",
+      "submit": "Berlangganan",
+      "success": "Anda telah berlangganan."
+    },
+    "rights": "Seluruh hak cipta dilindungi."
+  },
+  "properties": {
+    "eyebrow": "Portofolio",
+    "title": "Properti",
+    "searchPlaceholder": "Cari nama, area atau kota…",
+    "filters": {
+      "location": "Lokasi",
+      "allLocations": "Semua lokasi",
+      "type": "Tipe Properti",
+      "allTypes": "Semua tipe",
+      "price": "Rentang Harga",
+      "bedrooms": "Kamar Tidur",
+      "any": "Semua",
+      "bathrooms": "Kamar Mandi",
+      "status": "Status",
+      "allStatus": "Semua status",
+      "sort": "Urutkan",
+      "reset": "Reset filter"
+    },
+    "sortOptions": {
+      "newest": "Terbaru",
+      "price-asc": "Harga: Rendah ke Tinggi",
+      "price-desc": "Harga: Tinggi ke Rendah",
+      "featured": "Unggulan"
+    },
+    "resultsCount": "{count} properti ditemukan",
+    "noResults": "Tidak ada properti yang sesuai dengan filter Anda.",
+    "noResultsHint": "Coba perluas pencarian atau reset filter."
+  },
+  "propertyTypes": {
+    "villa": "Vila",
+    "house": "Rumah",
+    "apartment": "Apartemen",
+    "estate": "Estate",
+    "land": "Tanah",
+    "commercial": "Komersial"
+  },
+  "statusLabels": {
+    "draft": "Draf",
+    "published": "Dijual",
+    "featured": "Unggulan",
+    "sold": "Terjual",
+    "rented": "Disewa",
+    "archived": "Diarsipkan"
+  },
+  "propertyDetail": {
+    "overview": "Ikhtisar",
+    "description": "Deskripsi",
+    "features": "Fitur & Fasilitas",
+    "gallery": "Galeri",
+    "location": "Lokasi",
+    "schedule": "Jadwalkan Kunjungan",
+    "contactAgent": "Hubungi Agen",
+    "whatsappAgent": "WhatsApp Agen",
+    "listedBy": "Ditawarkan oleh",
+    "similar": "Anda Mungkin Juga Suka",
+    "bedrooms": "Kamar Tidur",
+    "bathrooms": "Kamar Mandi",
+    "landSize": "Luas Tanah",
+    "buildingSize": "Luas Bangunan",
+    "parking": "Parkir",
+    "propertyType": "Tipe Properti",
+    "yearBuilt": "Tahun Dibangun",
+    "certificate": "Sertifikat",
+    "scheduleModal": {
+      "title": "Jadwalkan Kunjungan",
+      "date": "Tanggal yang diinginkan",
+      "submit": "Ajukan Kunjungan",
+      "success": "Permintaan diterima — kami akan mengonfirmasi jadwal kunjungan Anda."
+    }
+  },
+  "features": {
+    "pool": "Kolam Renang",
+    "garden": "Taman",
+    "garage": "Garasi",
+    "furnished": "Furnished",
+    "ocean_view": "Pemandangan Laut",
+    "smart_home": "Smart Home",
+    "security": "Keamanan",
+    "air_conditioning": "AC",
+    "parking": "Parkir"
+  },
+  "common": {
+    "loading": "Memuat…",
+    "error": "Terjadi kesalahan.",
+    "backHome": "Kembali ke Beranda",
+    "viewDetails": "Lihat Detail",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "delete": "Hapus",
+    "confirm": "Konfirmasi",
+    "close": "Tutup",
+    "language": "Bahasa",
+    "currency": "IDR"
+  },
+  "errorStates": {
+    "notFoundTitle": "Halaman Tidak Ditemukan",
+    "notFoundBody": "Halaman yang Anda cari tidak ada atau telah dipindahkan.",
+    "unauthorizedTitle": "Area Terbatas",
+    "unauthorizedBody": "Anda memerlukan akses administrator untuk melihat halaman ini.",
+    "noPropertiesTitle": "Belum Ada Properti",
+    "noPropertiesBody": "Properti yang dipublikasikan akan muncul di sini.",
+    "uploadErrorTitle": "Unggahan Gagal",
+    "uploadErrorBody": "Gambar tersebut gagal diunggah. Periksa ukuran dan format berkas, lalu coba lagi."
+  },
+  "admin": {
+    "login": {
+      "title": "Masuk Admin",
+      "subtitle": "Konsol Property Agency & Management",
+      "email": "Email",
+      "password": "Kata Sandi",
+      "submit": "Masuk",
+      "signingIn": "Sedang masuk…",
+      "demoNote": "Kredensial demo disediakan melalui Netlify Identity — lihat README proyek.",
+      "back": "Kembali ke situs"
+    },
+    "sidebar": {
+      "dashboard": "Dashboard",
+      "properties": "Properti",
+      "addProperty": "Tambah Properti",
+      "inquiries": "Pertanyaan",
+      "agents": "Agen",
+      "settings": "Pengaturan",
+      "logout": "Keluar",
+      "viewSite": "Lihat Situs"
+    },
+    "topbar": {
+      "search": "Cari…",
+      "notifications": "Notifikasi"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "welcome": "Berikut performa portofolio Anda.",
+      "totalProperties": "Total Properti",
+      "published": "Dipublikasikan",
+      "drafts": "Draf",
+      "sold": "Terjual / Disewa",
+      "totalInquiries": "Total Pertanyaan",
+      "listingsOverTime": "Listing dari Waktu ke Waktu",
+      "inquiriesOverTime": "Pertanyaan dari Waktu ke Waktu",
+      "statusBreakdown": "Status Properti",
+      "recentProperties": "Properti Terbaru",
+      "recentInquiries": "Pertanyaan Terbaru",
+      "activity": "Linimasa Aktivitas"
+    },
+    "propertiesTable": {
+      "title": "Properti",
+      "add": "Tambah Properti",
+      "image": "Gambar",
+      "name": "Nama Properti",
+      "location": "Lokasi",
+      "price": "Harga",
+      "type": "Tipe",
+      "status": "Status",
+      "created": "Dibuat",
+      "actions": "Aksi",
+      "view": "Lihat",
+      "edit": "Ubah",
+      "duplicate": "Duplikat",
+      "delete": "Hapus",
+      "publish": "Publikasikan",
+      "unpublish": "Batalkan Publikasi",
+      "deleteConfirm": "Hapus properti ini secara permanen? Tindakan ini tidak dapat dibatalkan.",
+      "empty": "Belum ada properti — tambahkan listing pertama Anda."
+    },
+    "propertyForm": {
+      "newTitle": "Tambah Properti",
+      "editTitle": "Ubah Properti",
+      "sectionBasics": "Informasi Dasar",
+      "sectionDetails": "Detail",
+      "sectionFeatures": "Fitur",
+      "sectionImages": "Gambar",
+      "sectionLocation": "Lokasi & Kontak",
+      "sectionSeo": "SEO",
+      "title": "Judul Properti",
+      "slug": "Slug",
+      "description": "Deskripsi",
+      "price": "Harga",
+      "currency": "Mata Uang",
+      "location": "Lokasi",
+      "address": "Alamat",
+      "propertyType": "Tipe Properti",
+      "status": "Status",
+      "bedrooms": "Kamar Tidur",
+      "bathrooms": "Kamar Mandi",
+      "landSize": "Luas Tanah (m²)",
+      "buildingSize": "Luas Bangunan (m²)",
+      "parking": "Parkir",
+      "yearBuilt": "Tahun Dibangun",
+      "certificate": "Sertifikat",
+      "featured": "Tandai sebagai Unggulan",
+      "latitude": "Lintang",
+      "longitude": "Bujur",
+      "whatsapp": "WhatsApp Khusus",
+      "agent": "Agen",
+      "seoTitle": "Judul SEO",
+      "seoDescription": "Deskripsi SEO",
+      "uploadHint": "Tarik & lepas gambar di sini, atau klik untuk memilih",
+      "setFeaturedImage": "Jadikan sampul",
+      "save": "Simpan Properti",
+      "saveDraft": "Simpan sebagai Draf",
+      "publish": "Simpan & Publikasikan",
+      "saving": "Menyimpan…",
+      "saved": "Properti disimpan.",
+      "validationError": "Mohon perbaiki kolom yang ditandai."
+    },
+    "inquiries": {
+      "title": "Pertanyaan",
+      "name": "Nama",
+      "contact": "Kontak",
+      "property": "Properti",
+      "message": "Pesan",
+      "date": "Tanggal",
+      "status": "Status",
+      "empty": "Belum ada pertanyaan.",
+      "statusOptions": {
+        "new": "Baru",
+        "contacted": "Dihubungi",
+        "follow-up": "Tindak Lanjut",
+        "closed": "Selesai"
+      }
+    },
+    "agents": {
+      "title": "Agen",
+      "add": "Tambah Agen",
+      "name": "Nama",
+      "email": "Email",
+      "phone": "Telepon",
+      "whatsapp": "WhatsApp",
+      "bio": "Bio"
+    },
+    "settings": {
+      "title": "Pengaturan",
+      "company": "Profil Perusahaan",
+      "companyName": "Nama Perusahaan",
+      "logo": "URL Logo",
+      "phone": "Telepon",
+      "whatsapp": "Nomor WhatsApp",
+      "email": "Email",
+      "address": "Alamat",
+      "social": "Tautan Sosial",
+      "seo": "Default SEO",
+      "currency": "Mata Uang Default",
+      "save": "Simpan Pengaturan",
+      "saved": "Pengaturan diperbarui."
+    }
+  }
+}

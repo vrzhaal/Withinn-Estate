@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.netlify/state.json
+.netlify/blobs-local
+.DS_Store
+*.log
+*.tsbuildinfo
